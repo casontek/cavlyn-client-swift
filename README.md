@@ -1,5 +1,7 @@
 # Cavlyn iOS SDK
 
+Documentation and integration guide: https://cavlyn.com/docs/ios-sdk
+
 The Cavlyn iOS SDK is a lightweight, zero-third-party-dependency Swift library for Apple Universal Links, deferred deep linking, and in-app conversion measurement.
 
 ## Features
