@@ -30,9 +30,9 @@ dependencies: [
 ```
 
 ### CocoaPods
-Add to your `Podfile`:
+CocoaPods Trunk no longer accepts new pods (it became read-only on December 2, 2026), so `Cavlyn` is not on Trunk. You can still install it from git in your `Podfile`:
 ```ruby
-pod 'Cavlyn', '~> 0.1'
+pod 'Cavlyn', :git => 'https://github.com/casontek/cavlyn-client-swift.git', :tag => '0.1.0'
 ```
 
 ---
